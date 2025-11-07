@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lanzar Dados</title>
+     <script src="script.js"></script>
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dado.css">
+<body>
+     <div class="container">
+    <h1>🎲 Lanza los Dados 🎲</h1>
+    <div class="dice">
+      <div id="dado1" class="cara" aria-hidden="true">
+        <img src="imagenes/dado1.svg" class="dado" id="imagenDado1">
+      </div>
+      <div id="dado2" class="cara" aria-hidden="true">
+        <img src="imagenes/dado2.svg" class="dado" id="imagenDado2">
+      </div>
+    </div>
+    <button class="btn btn-success" onclick="lanzarDados()">Lanzar</button>
+    <p id="resultado"></p>
+  </div>
+
+   <script src="/js/dados.js"></script>
+</body>
+</html>

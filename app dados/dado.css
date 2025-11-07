@@ -1,0 +1,19 @@
+.dado {
+  width: 100px;
+  height: 100px;
+  transition: transform 0.3s ease;
+}
+
+/* 🎞️ Animación de rotación tipo dado */
+@keyframes girarDado {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(180deg) scale(1.2); }
+  50% { transform: rotate(360deg) scale(1); }
+  75% { transform: rotate(540deg) scale(1.2); }
+  100% { transform: rotate(720deg) scale(1); }
+}
+
+/* Esta clase se activa temporalmente al tirar */
+.animar {
+  animation: girarDado 0.8s ease-in-out;
+}

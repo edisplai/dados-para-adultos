@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de Nombres</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dado.css">
+</head>
+
+<body>
+    <form>
+    <div class="nombreDeUsuario" id="NombreJugador">
+      <label for="jugador">jugador 1</label>
+      <input type="text" id="jugador1">
+      <button type="button" id="btn1">enviar</button>
+      <br><br>
+      <label for="jugador">jugador 2</label>
+      <input type="text" id="jugador2">
+      <button type="button" id="btn2">enviar</button>
+    </div>
+  </form>
+
+  <div id="resultado"></div>
+
+  <!-- script AL FINAL para garantizar que el DOM ya esté cargado -->
+  <script src="nombres.js"></script>
+</body>
+</html>
